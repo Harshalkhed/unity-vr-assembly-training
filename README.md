@@ -2,6 +2,10 @@
 
 A Unity package for turning CAD/FBX assemblies into VR assembly and disassembly training: automated editor setup, runtime interaction, visual feedback, SOP-driven steps, and a diagnostics export. It is the simulation and authoring foundation of a larger industrial VR training LMS.
 
+![Procedure Board design concept](Design/ProcedureBoard-Concept.png)
+
+*Design concept (a mock-up, not a capture) of the in-headset Procedure Board: SOP steps, current-step detail, safety note, required tools, and 3D part labels. The implemented board follows this spec (`PHASE1_PROCEDURE_BOARD_UI_SPEC.md`); real in-headset screenshots are a welcome contribution.*
+
 ## Status — please read
 - **Early stage, single maintainer.** No releases, external contributors or downstream dependents yet.
 - Developed and tested against **one reference project**. Other models and devices will hit gaps; see "Known gaps" in [SDK_REFERENCE.md](SDK_REFERENCE.md) and [UNIVERSALITY_EVALUATION.md](UNIVERSALITY_EVALUATION.md).
