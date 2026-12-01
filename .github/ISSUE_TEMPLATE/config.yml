@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/Harshalkhed/unity-vr-assembly-training/discussions
+    about: Ask questions or share what you're building in Discussions.
