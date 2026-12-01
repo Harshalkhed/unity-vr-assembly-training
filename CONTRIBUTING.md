@@ -12,7 +12,7 @@ The tests are Unity EditMode tests in `Assets/VRAssemblySDK/Tests/Editor`.
 
 1. Add the package to your project, then list it under `testables` in `Packages/manifest.json` (Unity only compiles a package's tests if it is listed):
    ```json
-   "testables": [ "com.yourcompany.vrassemblysdk" ]
+   "testables": [ "com.expstudios.vrassemblysdk" ]
    ```
 2. Open **Window > General > Test Runner > EditMode**, or use **VR Assembly SDK > Diagnostics > Run SDK Tests And Export**, which also writes a readable results file.
 

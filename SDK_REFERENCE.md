@@ -1,6 +1,6 @@
 # VR Assembly SDK — Reference
 
-**Package:** `com.yourcompany.vrassemblysdk` · **Repo:** this repository · **Reference project:** VR-Harshal-EXP-Studios `VR_GEN` (scene `MainVR_Scene`, air-filter procedure `Assembly_001`)
+**Package:** `com.expstudios.vrassemblysdk` · **Repo:** this repository · **Reference project:** VR-Harshal-EXP-Studios `VR_GEN` (scene `MainVR_Scene`, air-filter procedure `Assembly_001`)
 **Status as of 2026-10-09:** 387/387 EditMode tests passing (Unity 6000.3.5f2, URP 17, XRI 3.3.1, OpenXR 1.16, Meta XR SDK 207).
 
 This is the current, complete reference for the SDK — what it does, how it is built, and how to reuse it in a new project. `README.md` is the original quick-start and predates most of what is below; `PRD.md`, `Architecture.md` and `Architecture-Essentials.md` remain the product and architecture sources of truth.
@@ -243,10 +243,10 @@ Content pinning: an Assessment attempt with no content manifest reference is not
 ```json
 // <NewProject>/Packages/manifest.json
 "dependencies": {
-  "com.yourcompany.vrassemblysdk": "file:<path-to-this-repository>",
+  "com.expstudios.vrassemblysdk": "file:<path-to-this-repository>",
   ...
 },
-"testables": [ "com.yourcompany.vrassemblysdk" ]
+"testables": [ "com.expstudios.vrassemblysdk" ]
 ```
 
 The package's `package.json` pulls in XRI, Input System, XR Management and OpenXR (the runtime assembly references them even for desktop use). Meta assemblies switch themselves on only if the Meta SDK is installed. Alternative: copy `Assets/VRAssemblySDK/` (you then maintain two copies).

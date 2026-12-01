@@ -283,7 +283,7 @@ namespace VRAssemblySDK.Editor
                         "- **NO TESTS WERE DISCOVERED** — this is not a pass.\n\n" +
                         "Likely causes:\n" +
                         "- the SDK package is not listed under `\"testables\"` in `Packages/manifest.json` " +
-                        "(add `\"testables\": [\"com.yourcompany.vrassemblysdk\"]`), so Unity never compiles its tests;\n" +
+                        "(add `\"testables\": [\"com.expstudios.vrassemblysdk\"]`), so Unity never compiles its tests;\n" +
                         "- the test assembly `VRAssemblySDK.Tests.Editor` has a compile error (see Editor.log below).\n";
                     Directory.CreateDirectory(OutputFolder);
                     File.WriteAllText(Path.Combine(OutputFolder, TestsName), none, new UTF8Encoding(false));

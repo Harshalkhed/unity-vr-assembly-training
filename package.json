@@ -1,5 +1,5 @@
 {
-  "name": "com.yourcompany.vrassemblysdk",
+  "name": "com.expstudios.vrassemblysdk",
   "version": "1.1.0",
   "displayName": "VR Assembly SDK",
   "description": "Production-grade modular VR assembly and disassembly training SDK for Unity. Converts CAD/FBX hierarchies into interactive VR training systems with automated editor setup, runtime interaction, visual feedback, and training analytics.",

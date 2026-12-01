@@ -17,7 +17,6 @@ https://github.com/Harshalkhed/unity-vr-assembly-training.git
 
 Dependencies (resolved automatically from `package.json`): XR Interaction Toolkit 3.0.5, Input System 1.8.2, XR Management 4.4.0, OpenXR 1.12.0.
 
-Note: the package id is still the placeholder `com.yourcompany.vrassemblysdk`; it will be renamed in a future release.
 
 ## Documentation
 - [SDK_REFERENCE.md](SDK_REFERENCE.md) — what the SDK is, how it is organised, known gaps and roadmap
