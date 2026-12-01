@@ -1,0 +1,33 @@
+# Unity-generated folders (this repo is a UPM package; these appear if it is opened as a project)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.utmp/
+
+# Diagnostics the SDK writes next to a project
+SDKDiagnostics/
+
+# IDE / OS
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.pidb
+*.booproj
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.unitypackage
+
+# NOTE: .meta files MUST stay committed — Unity needs them for packages installed from a git URL.

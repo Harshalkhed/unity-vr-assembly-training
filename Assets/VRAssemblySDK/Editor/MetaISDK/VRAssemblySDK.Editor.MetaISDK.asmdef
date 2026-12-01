@@ -1,0 +1,40 @@
+{
+  "name": "VRAssemblySDK.Editor.MetaISDK",
+  "rootNamespace": "VRAssemblySDK.Editor.MetaISDK",
+  "references": [
+    "VRAssemblySDK.Editor",
+    "VRAssemblySDK.Runtime",
+    "VRAssemblySDK.Runtime.MetaISDK",
+    "Oculus.Interaction",
+    "Oculus.Interaction.Editor",
+    "Oculus.Interaction.OVR",
+    "Oculus.Interaction.OVR.Editor",
+    "Oculus.VR",
+    "Oculus.VR.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "VRASSEMBLY_META_ISDK",
+    "VRASSEMBLY_META_OVR"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.meta.xr.sdk.interaction",
+      "expression": "",
+      "define": "VRASSEMBLY_META_ISDK"
+    },
+    {
+      "name": "com.meta.xr.sdk.interaction.ovr",
+      "expression": "",
+      "define": "VRASSEMBLY_META_OVR"
+    }
+  ],
+  "noEngineReferences": false
+}

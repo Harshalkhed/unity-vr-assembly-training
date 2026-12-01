@@ -1,0 +1,43 @@
+{
+  "name": "VRAssemblySDK.Tests.MetaISDK",
+  "rootNamespace": "VRAssemblySDK.Tests",
+  "references": [
+    "VRAssemblySDK.Runtime",
+    "VRAssemblySDK.Runtime.MetaISDK",
+    "VRAssemblySDK.Editor",
+    "VRAssemblySDK.Editor.MetaISDK",
+    "Oculus.Interaction",
+    "Oculus.Interaction.OVR",
+    "Unity.XR.Interaction.Toolkit",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS",
+    "VRASSEMBLY_META_ISDK",
+    "VRASSEMBLY_META_OVR"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.meta.xr.sdk.interaction",
+      "expression": "",
+      "define": "VRASSEMBLY_META_ISDK"
+    },
+    {
+      "name": "com.meta.xr.sdk.interaction.ovr",
+      "expression": "",
+      "define": "VRASSEMBLY_META_OVR"
+    }
+  ],
+  "noEngineReferences": false
+}

@@ -1,0 +1,25 @@
+{
+  "name": "VRAssemblySDK.Runtime.MetaISDK",
+  "rootNamespace": "VRAssemblySDK.Interaction.Backend.MetaISDK",
+  "references": [
+    "VRAssemblySDK.Runtime",
+    "Oculus.Interaction"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "VRASSEMBLY_META_ISDK"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.meta.xr.sdk.interaction",
+      "expression": "",
+      "define": "VRASSEMBLY_META_ISDK"
+    }
+  ],
+  "noEngineReferences": false
+}

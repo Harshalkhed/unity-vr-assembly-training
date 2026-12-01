@@ -1,0 +1,12 @@
+# Normalise line endings; keep binary assets untouched.
+* text=auto
+*.cs text diff=csharp
+*.md text
+*.json text
+*.asmdef text
+*.meta text
+*.png binary
+*.jpg binary
+*.asset binary
+*.unity binary
+*.prefab binary

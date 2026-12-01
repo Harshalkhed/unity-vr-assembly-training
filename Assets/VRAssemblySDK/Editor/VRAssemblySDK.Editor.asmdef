@@ -1,0 +1,26 @@
+{
+  "name": "VRAssemblySDK.Editor",
+  "rootNamespace": "VRAssemblySDK.Editor",
+  "references": [
+    "VRAssemblySDK.Runtime",
+    "VRAssemblySDK.Runtime.SaveLoad",
+    "Unity.XR.Interaction.Toolkit",
+    "Unity.XR.Interaction.Toolkit.Editor",
+    "Unity.XR.Management",
+    "Unity.XR.Management.Editor",
+    "Unity.XR.OpenXR",
+    "UnityEditor.TestRunner",
+    "UnityEngine.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+  "name": "VRAssemblySDK.Runtime",
+  "rootNamespace": "VRAssemblySDK",
+  "references": [
+    "Unity.XR.Interaction.Toolkit",
+    "Unity.InputSystem",
+    "Unity.XR.Management",
+    "Unity.XR.OpenXR",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
