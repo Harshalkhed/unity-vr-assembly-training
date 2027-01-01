@@ -195,7 +195,7 @@ namespace VRAssemblySDK.Editor.Windows
             }
 
             if (missingBridge > 0)
-                AddWarning($"{missingBridge} part(s) missing PartInteractionBridge. Run Setup Selected Model to add it automatically.", null,
+                AddWarning($"{missingBridge} part(s) missing PartInteractionBridge. Click Fix to add it to all active parts missing it in loaded scenes.", null,
                     () => AddComponentToAllParts<Visuals.PartInteractionBridge>());
 
             if (missingGuide > 0)
