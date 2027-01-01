@@ -33,49 +33,34 @@ Licensed under the [MIT License](LICENSE).
 
 ## First Use — Quick Start
 
-### Step 1 — Create SDK Settings
-`Assets > Create > VR Assembly SDK > SDK Settings`
+### Step 1 — Prepare the project
+Choose **Assets > Create > VR Assembly SDK > SDK Settings** and save the asset as `Assets/VRAssemblySDK/Resources/VRAssemblySDKSettings.asset`.
 
-Place at: `Assets/VRAssemblySDK/Resources/VRAssemblySDKSettings.asset`
+In **Edit > Project Settings > Tags and Layers**, add the `Steps` layer. In **Physics > Layer Collision Matrix**, enable Default ↔ Steps and disable Steps ↔ Steps so sockets do not trigger each other.
 
 ### Step 2 — Import your FBX
-Drag your industrial FBX into the scene.
+Drag the FBX into a new scene. For a multi-part assembly, use a separate direct child of the model root for each part, with mesh geometry on or under that child. For CAD pivot or scale issues, see **Tools > VR Assembly SDK > FBX Processor**.
 
-For CAD imports with pivot/scale issues, run:
-`Tools > VR Assembly SDK > FBX Processor`
+### Step 3 — Run the setup wizard
+Select the model root in the Hierarchy and open **Tools > VR Assembly SDK > Setup Selected Model**. Set a unique **Assembly ID**, choose **Mode** (Ordered or Free) and check **Output Folder**. For a project without the Meta Interaction SDK, enable **Add XR Components** and select XRI under **Advanced Settings > Assembly Behaviour > Interaction Backend**.
 
-### Step 3 — Auto-Setup the model
-Select the FBX root in the hierarchy, then:
-`Tools > VR Assembly SDK > Setup Selected Model`
+Click **Run Full Setup** and allow the wizard to create the output folder if prompted. Check **Last Run** for errors before continuing.
 
-This automatically adds:
-- XRGrabInteractable, Rigidbody
-- Colliders, SnapAnchors
-- AssemblablePart, AssemblySocket
-- PartAnchorSystem, GrabProfileApplicator, PhysicsStabilizer
-- PartInteractionBridge
+### Step 4 — Inspect the generated assets
+Use **Ping Definition** to locate the generated `AssemblyDefinition`. The default output is `Assets/VRAssemblySDK/Data/Assemblies/<Assembly ID>/`, with part and socket assets in the `Parts` and `Sockets` subfolders. The wizard also creates a matching socket beside each part in the scene.
 
-### Step 4 — Create an Assembly Definition
-`Assets > Create > VR Assembly SDK > Assembly Definition`
+### Step 5 — Check the session manager
+If there is no `AssemblySessionManager`, the wizard creates **VRAssembly Session Manager** and assigns the generated definition. On an existing manager, it only fills an empty Definition field. Check the reference in the Inspector if the manager already pointed to another assembly.
 
-Link your parts and sockets. Choose Ordered or Free mode.
+### Step 6 — Check the visual systems
+A newly created manager includes `GhostPreviewSystem`, `AssemblyStepGuide` and `PartLabelSystem`. If the wizard reused a manager, check its existing components.
 
-### Step 5 — Add the Session Manager
-Create a GameObject → add `AssemblySessionManager` → assign the Assembly Definition.
+1. Add `HighlightSystem` to the manager if the scene does not already have one.
+2. Under **Assets > Create > VR Assembly SDK**, create **Ghost Material Settings** and **Highlight Settings**. Assign them to the Settings fields on `GhostPreviewSystem` and `HighlightSystem`, respectively.
+3. Open **Tools > VR Assembly SDK > Visual Validation Report** and click **Run Validation**. If the report flags missing `PartInteractionBridge` components, use **Fix** on that row. This adds the component to all active assembly parts missing it in loaded scenes. Run validation again to check the result.
 
-### Step 6 — Add Visual Systems (Phase 4)
-Create a `[VRAssemblySDK] Manager` GameObject and add:
-- `GhostPreviewSystem` + `GhostScoreUpdater`
-- `HighlightSystem`
-- `AssemblyDebugVisualizer` (development builds only)
-
-Run: `Tools > VR Assembly SDK > Visual Validation Report` to verify setup.
-
-### Step 7 — Pre-Build Validation
-Before building: `Tools > VR Assembly SDK > Production Optimizer`
-
-The `BuildValidationPipeline` runs automatically on every build and blocks
-the build if critical issues are found.
+### Step 7 — Validate before building
+Save the scene. Select the model root and run **Tools > VR Assembly SDK > Validate Scene**. Review the report and resolve any errors before building. **Tools > VR Assembly SDK > Production Optimizer** provides optional scene optimization actions.
 
 ---
 
